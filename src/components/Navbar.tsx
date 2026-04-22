@@ -41,6 +41,8 @@ export function Navbar() {
     if (user.role === "admin") {
       return [
         { label: "Dashboard", path: "/admin" },
+        { label: "Job Search", path: "/job-search" },
+        { label: "Resume ATS", path: "/resume-analysis" },
       ];
     }
     return [
@@ -50,6 +52,8 @@ export function Navbar() {
       { label: "Leaderboard", path: "/leaderboard" },
       { label: "AI Interview", path: "/interview" },
       { label: "Study Assistant", path: "/study-assistant" },
+      { label: "Job Search", path: "/job-search" },
+      { label: "Resume ATS", path: "/resume-analysis" },
     ];
   };
 

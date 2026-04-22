@@ -19,6 +19,8 @@ import ProfileEdit from "./pages/ProfileEdit";
 import Interview from "./pages/Interview";
 import StudyAssistant from "./pages/StudyAssistant";
 import Leaderboard from "./pages/Leaderboard";
+import JobSearch from "./pages/JobSearch";
+import ResumeAnalysis from "./pages/ResumeAnalysis";
 
 const queryClient = new QueryClient();
 
@@ -40,6 +42,8 @@ const App = () => (
               <Route path="/roadmap" element={<ProtectedRoute requiredRole="student"><Roadmap /></ProtectedRoute>} />
               <Route path="/interview" element={<ProtectedRoute requiredRole="student"><Interview /></ProtectedRoute>} />
               <Route path="/study-assistant" element={<ProtectedRoute requiredRole="student"><StudyAssistant /></ProtectedRoute>} />
+              <Route path="/job-search" element={<ProtectedRoute><JobSearch /></ProtectedRoute>} />
+              <Route path="/resume-analysis" element={<ProtectedRoute><ResumeAnalysis /></ProtectedRoute>} />
               <Route path="/leaderboard" element={<ProtectedRoute requiredRole="student"><Leaderboard /></ProtectedRoute>} />
               <Route path="/exam/:type" element={<ProtectedRoute requiredRole="student"><Exam /></ProtectedRoute>} />
               <Route path="/admin" element={<ProtectedRoute requiredRole="admin"><AdminDashboard /></ProtectedRoute>} />
